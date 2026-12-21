@@ -1,1 +1,0 @@
-wireguard://2HWi825vzlgFBMXakmw%2BeFvvLAErxqImR%2BWeYNtGvmY%3D@d10.desperadoo.com:61234?address=172.0.5.228%2F32&presharedkey=&reserved=0%2C0%2C0&publickey=HaqsgGeiey2eY1%2FdpyLPKYRBhOpMzaTnZ1QCpxPh51w%3D&mtu=1420#%40FarazV2ray
