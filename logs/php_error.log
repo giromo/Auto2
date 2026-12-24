@@ -7,3 +7,5 @@ cURL Error for vmess: The requested URL returned error: 502
 cURL Error for tuic: The requested URL returned error: 429
 cURL Error for wireguard: The requested URL returned error: 429
 cURL Error for shadowsocks: Recv failure: Connection reset by peer
+cURL Error for vmess: The requested URL returned error: 503
+cURL Error for shadowsocks: The requested URL returned error: 503
