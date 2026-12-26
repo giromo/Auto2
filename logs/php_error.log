@@ -11,3 +11,4 @@ cURL Error for vmess: The requested URL returned error: 503
 cURL Error for shadowsocks: The requested URL returned error: 503
 cURL Error for shadowsocksr: The requested URL returned error: 404
 cURL Error for wireguard: The requested URL returned error: 404
+cURL Error for wireguard: The requested URL returned error: 404
